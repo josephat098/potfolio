@@ -1,0 +1,26 @@
+[
+  {
+    "year": "2024",
+    "title": "Started B.Sc. Information Technology",
+    "description": "Began my academic journey at Maseno University, School of Computing and Informatics.",
+    "type": "education"
+  },
+  {
+    "year": "2025",
+    "title": "CCNA 1 Certification",
+    "description": "Completed Cisco Networking Academy coursework for Introduction to Networks.",
+    "type": "certification"
+  },
+  {
+    "year": "2026",
+    "title": "Seeking IT Attachment",
+    "description": "Applying academic knowledge to real-world projects and seeking an attachment opportunity.",
+    "type": "milestone"
+  },
+  {
+    "year": "Upcoming",
+    "title": "Cyber Security Landscape",
+    "description": "Planning to expand my skill set into the Cyber Security landscape, focusing on network defense and ethical hacking.",
+    "type": "planned"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "role": "B.Sc. Information Technology Student",
+    "organization": "Maseno University — School of Computing & Informatics",
+    "period": "2024 – Present (Expected 2028)",
+    "location": "Kisumu, Kenya",
+    "type": "Academic",
+    "description": "Engaged in comprehensive study of computer hardware, software engineering, relational database management, data structures, and Cisco networking principles.",
+    "achievements": [
+      "Completed CCNA 1 (Introduction to Networks) coursework and practical subnetting labs.",
+      "Developing institutional web application architectures (Jostech Genesis, Maseno TFMS).",
+      "Active participant in tech study groups and peer software problem solving."
+    ],
+    "technologies": ["Python", "Django", "MySQL", "Cisco Packet Tracer", "HTML/CSS", "JavaScript"]
+  },
+  {
+    "role": "Independent Project Developer & Innovator",
+    "organization": "Jostech Genesis Initiative",
+    "period": "2024 – Present",
+    "location": "Kisumu, Kenya",
+    "type": "Project",
+    "description": "Designing and building end-to-end full-stack prototypes and automation tools to solve practical administrative and operational bottlenecks.",
+    "achievements": [
+      "Architected Jostech Genesis multi-service student and developer platform.",
+      "Designed database schema for Maseno Transport Fleet Management System (TFMS).",
+      "Created Python system monitoring scripts for automated server uptime health alerts."
+    ],
+    "technologies": ["Django", "Python", "MySQL", "Tailwind CSS", "Bash", "REST APIs"]
+  },
+  {
+    "role": "Graphic & Interface Designer",
+    "organization": "Creative & Digital Media Projects",
+    "period": "2023 – Present",
+    "location": "Kisumu, Kenya",
+    "type": "Community",
+    "description": "Crafting visual identities, marketing collateral, event posters, and web user interface prototypes with a focus on visual hierarchy and typography.",
+    "achievements": [
+      "Designed digital flyers, brand marks, and high-impact event posters for campus communities.",
+      "Created UI/UX wireframes and high-fidelity mockups for web platform initiatives."
+    ],
+    "technologies": ["Adobe Illustrator", "Photoshop", "Figma", "Canva"]
+  }
+]

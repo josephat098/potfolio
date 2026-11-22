@@ -1,0 +1,39 @@
+{
+  "programming": [
+    { "name": "HTML", "level": "Practical Experience" },
+    { "name": "CSS", "level": "Practical Experience" },
+    { "name": "JavaScript", "level": "Intermediate" },
+    { "name": "Python", "level": "Learning" },
+    { "name": "Java", "level": "Intermediate" },
+    { "name": "Django", "level": "Learning" }
+  ],
+  "networking": [
+    { "name": "Cisco Networking Fundamentals", "level": "Learning (CCNA 1)" },
+    { "name": "IP Addressing & Subnetting", "level": "Intermediate" },
+    { "name": "Network Troubleshooting", "level": "Practical Experience" },
+    { "name": "Basic Network Security", "level": "Learning" }
+  ],
+  "database_backend": [
+    { "name": "MySQL", "level": "Practical Experience" },
+    { "name": "Database Design", "level": "Intermediate" },
+    { "name": "Django ORM", "level": "Learning" },
+    { "name": "Authentication Systems", "level": "Learning" }
+  ],
+  "design_creative": [
+    { "name": "Graphic Design", "level": "Practical Experience" },
+    { "name": "UI/UX Design", "level": "Learning" },
+    { "name": "Website Interface Design", "level": "Practical Experience" }
+  ],
+  "Basic Computer Literacy":[
+   {"name":"Word Processing","level":"Practical Experience"},
+   {"name":"Excel/Spreadsheet","level":"Practical Experience"},
+   {"name":"OS Configuration","level":"Practical Experience"}
+  ],
+  "professional": [
+    { "name": "Leadership", "level": "Practical Experience" },
+    { "name": "Communication", "level": "Practical Experience" },
+    { "name": "Teamwork", "level": "Practical Experience" },
+    { "name": "Problem-solving", "level": "Practical Experience" },
+    { "name": "Project Coordination", "level": "Intermediate" }
+  ]
+}
