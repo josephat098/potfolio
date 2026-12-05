@@ -1,4 +1,4 @@
-import { Mail, MapPin, GraduationCap, Clock, MessageSquare, ShieldCheck } from "lucide-react";
+import { Mail, MapPin, GraduationCap, Clock, MessageSquare, ShieldCheck, Phone, MessageCircle } from "lucide-react";
 import Section from "@/components/ui/Section";
 import Card from "@/components/ui/Card";
 import ContactForm from "@/components/sections/ContactForm";
@@ -35,10 +35,10 @@ export default function ContactPage() {
         <span className="text-xs font-bold uppercase tracking-widest text-[#D9A321] mb-2 block">
           Get in Touch
         </span>
-        <h1 className="text-4xl md:text-5xl font-extrabold text-[#071B33] dark:text-white tracking-tight mb-4">
+        <h1 className="text-4xl md:text-5xl font-extrabold text-[#071B33] tracking-tight mb-4">
           Contact & <span className="text-[#D9A321]">Collaboration</span>
         </h1>
-        <p className="text-lg text-[#5A6472] dark:text-slate-300 leading-relaxed">
+        <p className="text-lg text-[#5A6472] leading-relaxed">
           Open to IT Industrial Attachment opportunities, software development projects, technical consultations, and academic research collaborations.
         </p>
         <div className="mt-4 w-16 h-1 bg-[#D9A321] rounded-full" />
@@ -49,19 +49,19 @@ export default function ContactPage() {
         {/* Left Column: Direct Info & Availability (5 cols) */}
         <MotionReveal delay={0.05} duration={0.3} className="lg:col-span-5 space-y-6">
           
-          {/* Status Card */}
-          <Card className="p-8 bg-gradient-to-br from-[#071B33] to-[#0D2544] text-white border-2 border-[#D9A321]">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 text-xs font-bold mb-4">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+          {/* Fixed Status Card (Now White) */}
+          <Card className="p-8 bg-white shadow-sm border-2 border-[#D9A321]">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold mb-4">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               Active Attachment Applicant
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">
+            <h3 className="text-2xl font-bold text-[#071B33] mb-2">
               Ready for Attachment
             </h3>
-            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
+            <p className="text-xs sm:text-sm text-[#5A6472] leading-relaxed mb-6">
               I am prepared to immediately integrate into software development, network support, or IT operations teams. Available in Kisumu and nationwide remote/hybrid setups.
             </p>
-            <div className="space-y-2 text-xs text-slate-300">
+            <div className="space-y-2 text-xs text-[#5A6472]">
               <div className="flex items-center gap-2">
                 <Clock size={14} className="text-[#D9A321]" />
                 <span>Response Time: Typically within 24 hours</span>
@@ -75,48 +75,87 @@ export default function ContactPage() {
 
           {/* Details Card */}
           <Card className="p-8 space-y-6">
-            <h3 className="text-lg font-bold text-[#071B33] dark:text-white pb-3 border-b border-slate-100 dark:border-[#1E3A5F]">
+            <h3 className="text-lg font-bold text-[#071B33] pb-3 border-b border-slate-100">
               Contact Coordinates
             </h3>
 
             <div className="space-y-4 text-sm">
+              {/* Email */}
               <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] dark:bg-[#102C52] flex items-center justify-center text-[#D9A321] shrink-0">
+                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] flex items-center justify-center text-[#D9A321] shrink-0">
                   <Mail size={18} />
                 </div>
                 <div>
-                  <span className="block text-xs text-slate-400">Direct Email</span>
+                  <span className="block text-xs text-[#5A6472]">Direct Email</span>
                   <a
                     href={`mailto:${config.email}`}
-                    className="font-bold text-[#071B33] dark:text-white hover:text-[#D9A321] transition-colors"
+                    className="font-bold text-[#071B33] hover:text-[#D9A321] transition-colors"
                   >
                     {config.email}
                   </a>
                 </div>
               </div>
 
+              {/* NEW: Phone Number */}
               <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] dark:bg-[#102C52] flex items-center justify-center text-[#D9A321] shrink-0">
+                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] flex items-center justify-center text-[#D9A321] shrink-0">
+                  <Phone size={18} />
+                </div>
+                <div>
+                  <span className="block text-xs text-[#5A6472]">Mobile Phone</span>
+                  {/* CHANGE THIS TO YOUR ACTUAL NUMBER */}
+                  <a
+                    href="tel:+254708802686" 
+                    className="font-bold text-[#071B33] hover:text-[#D9A321] transition-colors"
+                  >
+                    +254 708 802 686
+                  </a>
+                </div>
+              </div>
+
+              {/* NEW: WhatsApp */}
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-[#25D366]/10 flex items-center justify-center text-[#25D366] shrink-0">
+                  <MessageCircle size={18} />
+                </div>
+                <div>
+                  <span className="block text-xs text-[#5A6472]">WhatsApp</span>
+                  {/* CHANGE THIS TO YOUR ACTUAL NUMBER (No + sign or spaces) */}
+                  <a
+                    href="https://wa.me/254708802686" 
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#071B33] hover:text-[#25D366] transition-colors"
+                  >
+                    Message me directly
+                  </a>
+                </div>
+              </div>
+
+              {/* Location */}
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] flex items-center justify-center text-[#D9A321] shrink-0">
                   <MapPin size={18} />
                 </div>
                 <div>
-                  <span className="block text-xs text-slate-400">Base Location</span>
-                  <span className="font-bold text-[#071B33] dark:text-white">
+                  <span className="block text-xs text-[#5A6472]">Base Location</span>
+                  <span className="font-bold text-[#071B33]">
                     {config.location}
                   </span>
                 </div>
               </div>
 
+              {/* University */}
               <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] dark:bg-[#102C52] flex items-center justify-center text-[#D9A321] shrink-0">
+                <div className="w-9 h-9 rounded-lg bg-[#F4F6F8] flex items-center justify-center text-[#D9A321] shrink-0">
                   <GraduationCap size={18} />
                 </div>
                 <div>
-                  <span className="block text-xs text-slate-400">University Institution</span>
-                  <span className="font-bold text-[#071B33] dark:text-white">
+                  <span className="block text-xs text-[#5A6472]">University Institution</span>
+                  <span className="font-bold text-[#071B33]">
                     {config.institution}
                   </span>
-                  <span className="block text-xs text-slate-400 mt-0.5">
+                  <span className="block text-xs text-[#5A6472] mt-0.5">
                     School of Computing & Informatics
                   </span>
                 </div>
@@ -124,8 +163,8 @@ export default function ContactPage() {
             </div>
 
             {/* Social links */}
-            <div className="pt-4 border-t border-slate-100 dark:border-[#1E3A5F]">
-              <span className="text-xs font-bold text-slate-400 block mb-3 uppercase tracking-wider">
+            <div className="pt-4 border-t border-slate-100">
+              <span className="text-xs font-bold text-[#5A6472] block mb-3 uppercase tracking-wider">
                 Professional Networks
               </span>
               <div className="flex gap-3">
@@ -133,7 +172,7 @@ export default function ContactPage() {
                   href={config.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="px-3.5 py-2 rounded-lg bg-[#F4F6F8] dark:bg-[#102C52] text-xs font-bold text-[#071B33] dark:text-white hover:text-[#D9A321] border border-slate-200 dark:border-[#1E3A5F] flex items-center gap-2 transition-colors"
+                  className="px-3.5 py-2 rounded-lg bg-[#F4F6F8] text-xs font-bold text-[#071B33] hover:text-[#D9A321] border border-slate-200 flex items-center gap-2 transition-colors"
                 >
                   <GithubIcon size={16} /> GitHub
                 </a>
@@ -141,7 +180,7 @@ export default function ContactPage() {
                   href={config.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="px-3.5 py-2 rounded-lg bg-[#F4F6F8] dark:bg-[#102C52] text-xs font-bold text-[#071B33] dark:text-white hover:text-[#D9A321] border border-slate-200 dark:border-[#1E3A5F] flex items-center gap-2 transition-colors"
+                  className="px-3.5 py-2 rounded-lg bg-[#F4F6F8] text-xs font-bold text-[#071B33] hover:text-[#D9A321] border border-slate-200 flex items-center gap-2 transition-colors"
                 >
                   <LinkedinIcon size={16} /> LinkedIn
                 </a>

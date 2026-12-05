@@ -4,20 +4,20 @@
     "issuer": "Cisco Networking Academy",
     "date": "SummerCamp25",
     "description": "Completed foundational networking coursework covering LAN design, IP addressing, and network implementation.",
-    "link": "/files/certifications/ccna-intro.pdf"
+    "link": "/certificates/ccna-intro.pdf"
   },
   {
     "title": "Hardware and Upgrade Support",
     "issuer": "Cisco Networking Academy",
     "date": "2025",
     "description": "Verified course badge covering computer hardware fundamentals, installation, and upgrade procedures.",
-    "link": "/files/certifications/hardware-upgrade.pdf"
+    "link": "/certificates/hardware-support.pdf"
   },
   {
     "title": "English for IT 1",
     "issuer": "Maseno Impact Series",
     "date": "2026",
     "description": "Specialized English communication skills tailored for Information Technology environments.",
-    "link": "/files/certifications/english-it.pdf"
+    "link": "/certificates/english-it.pdf"
   }
 ]

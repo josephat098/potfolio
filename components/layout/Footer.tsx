@@ -17,26 +17,26 @@ const LinkedinIcon = ({ size = 20 }: { size?: number }) => (
 
 export default function Footer() {
   return (
-    <footer className="bg-[#071B33] text-slate-300 border-t border-[#1E3A5F] pt-16 pb-12 transition-colors">
+    <footer className="bg-[#F4F6F8] text-[#2D3748] border-t border-slate-200 pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-[#1E3A5F]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-200">
           
           {/* Brand & Bio (2 cols) */}
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="flex items-center gap-2 group">
-              <span className="w-9 h-9 rounded-lg bg-[#0D2544] border border-[#D9A321] text-[#D9A321] font-extrabold text-lg flex items-center justify-center">
+              <span className="w-9 h-9 rounded-lg bg-[#071B33] border border-[#D9A321] text-[#D9A321] font-extrabold text-lg flex items-center justify-center">
                 JO
               </span>
-              <span className="text-xl font-bold text-white tracking-tight">
+              <span className="text-xl font-bold text-[#071B33] tracking-tight">
                 Josephat Opiyo Ochieng
               </span>
             </Link>
             
-            <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
+            <p className="text-sm text-[#5A6472] max-w-sm leading-relaxed">
               Information Technology student at Maseno University. Building robust software architectures, mastering Cisco networking principles, and crafting intuitive user interfaces.
             </p>
 
-            <div className="flex flex-col gap-2 pt-2 text-xs text-slate-400">
+            <div className="flex flex-col gap-2 pt-2 text-xs text-[#5A6472]">
               <span className="flex items-center gap-2">
                 <GraduationCap size={15} className="text-[#D9A321]" />
                 Maseno University — School of Computing & Informatics
@@ -50,7 +50,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+            <h3 className="text-sm font-bold text-[#071B33] uppercase tracking-wider mb-4">
               Explore
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -84,7 +84,7 @@ export default function Footer() {
 
           {/* Portfolio & Creative */}
           <div>
-            <h3 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+            <h3 className="text-sm font-bold text-[#071B33] uppercase tracking-wider mb-4">
               Specialties
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -118,7 +118,7 @@ export default function Footer() {
 
           {/* Connect */}
           <div>
-            <h3 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+            <h3 className="text-sm font-bold text-[#071B33] uppercase tracking-wider mb-4">
               Connect
             </h3>
             <div className="flex gap-3 mb-4">
@@ -126,7 +126,7 @@ export default function Footer() {
                 href="https://github.com/josephat098"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-lg bg-[#0D2544] border border-[#1E3A5F] flex items-center justify-center text-slate-300 hover:text-[#D9A321] hover:border-[#D9A321] transition-colors"
+                className="w-9 h-9 rounded-lg bg-white border border-slate-300 flex items-center justify-center text-[#5A6472] hover:text-[#D9A321] hover:border-[#D9A321] transition-colors shadow-sm"
                 aria-label="GitHub Profile"
               >
                 <GithubIcon size={18} />
@@ -135,20 +135,20 @@ export default function Footer() {
                 href="https://linkedin.com/in/josephat-opiyo"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-lg bg-[#0D2544] border border-[#1E3A5F] flex items-center justify-center text-slate-300 hover:text-[#D9A321] hover:border-[#D9A321] transition-colors"
+                className="w-9 h-9 rounded-lg bg-white border border-slate-300 flex items-center justify-center text-[#5A6472] hover:text-[#D9A321] hover:border-[#D9A321] transition-colors shadow-sm"
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinIcon size={18} />
               </a>
               <a
                 href="mailto:ochiengjosephat38@gmail.com"
-                className="w-9 h-9 rounded-lg bg-[#0D2544] border border-[#1E3A5F] flex items-center justify-center text-slate-300 hover:text-[#D9A321] hover:border-[#D9A321] transition-colors"
+                className="w-9 h-9 rounded-lg bg-white border border-slate-300 flex items-center justify-center text-[#5A6472] hover:text-[#D9A321] hover:border-[#D9A321] transition-colors shadow-sm"
                 aria-label="Email Contact"
               >
                 <Mail size={18} />
               </a>
             </div>
-            <p className="text-xs text-slate-400">
+            <p className="text-xs text-[#5A6472]">
               Open to IT attachment, junior developer roles, and technical collaborations.
             </p>
           </div>
@@ -156,10 +156,10 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© 2026 Josephat Opiyo Ochieng. Built with Next.js, TypeScript & Tailwind CSS.</p>
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#5A6472]">
+          <p>© 2026 Josephat Opiyo Ochieng.</p>
           <div className="flex items-center gap-6">
-            <span>Option 2 Frontend-First Launch</span>
+            <span>Built with Next.js, TypeScript & Tailwind CSS.</span>
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
               className="inline-flex items-center gap-1 hover:text-[#D9A321] transition-colors"

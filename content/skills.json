@@ -19,15 +19,21 @@
     { "name": "Django ORM", "level": "Learning" },
     { "name": "Authentication Systems", "level": "Learning" }
   ],
+  "ai_and_innovation": [
+    { "name": "Prompt Engineering", "level": "" },
+    { "name": "AI-Assisted Development", "level": "" },
+    { "name": "Rapid Prototyping (AI)", "level": "" },
+    { "name": "AI for Technical Learning", "level": "" }
+  ],
   "design_creative": [
     { "name": "Graphic Design", "level": "Practical Experience" },
     { "name": "UI/UX Design", "level": "Learning" },
     { "name": "Website Interface Design", "level": "Practical Experience" }
   ],
-  "Basic Computer Literacy":[
-   {"name":"Word Processing","level":"Practical Experience"},
-   {"name":"Excel/Spreadsheet","level":"Practical Experience"},
-   {"name":"OS Configuration","level":"Practical Experience"}
+  "basic_literacy": [
+    { "name": "Word Processing", "level": "Practical Experience" },
+    { "name": "Excel/Spreadsheet", "level": "Practical Experience" },
+    { "name": "OS Configuration", "level": "Practical Experience" }
   ],
   "professional": [
     { "name": "Leadership", "level": "Practical Experience" },

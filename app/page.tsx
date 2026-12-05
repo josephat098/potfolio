@@ -5,6 +5,7 @@ import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import MotionReveal from "@/components/theme/MotionReveal";
+import CoreFocus from "@/components/sections/CoreFocus"; // <-- ADDED IMPORT
 import { getSkills, getCertifications } from "@/lib/content";
 import {
   Code,
@@ -44,10 +45,17 @@ export default function HomePage() {
       {/* 1. Hero Section */}
       <Hero />
 
-      {/* 2. Featured Projects */}
+      {/* 2. NEW: Core Focus Statement (Right below the Hero buttons) */}
+      <div className="bg-white py-10 sm:py-14 border-b border-slate-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <CoreFocus />
+        </div>
+      </div>
+
+      {/* 3. Featured Projects */}
       <FeaturedProjects />
 
-      {/* 3. Academic & Technical Profile Summary */}
+      {/* 4. Academic & Technical Profile Summary */}
       <Section
         id="profile-overview"
         tag="Academic Foundation"
@@ -60,23 +68,23 @@ export default function HomePage() {
           <MotionReveal delay={0.05} duration={0.3} className="h-full">
             <Card className="p-8 flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] flex items-center justify-center text-[#D9A321] mb-6">
+                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] border border-slate-200 flex items-center justify-center text-[#D9A321] mb-6">
                   <GraduationCap size={24} />
                 </div>
                 <span className="text-xs font-bold text-[#D9A321] uppercase tracking-wider block mb-1">
                   Degree Program
                 </span>
-                <h3 className="text-xl font-bold text-[#071B33] dark:text-white mb-2">
+                <h3 className="text-xl font-bold text-[#071B33] mb-2">
                   B.Sc. Information Technology
                 </h3>
-                <p className="text-sm font-semibold text-[#071B33] dark:text-slate-200 mb-4">
+                <p className="text-sm font-semibold text-[#071B33] mb-4">
                   Maseno University (2024 – 2028)
                 </p>
-                <p className="text-sm text-[#5A6472] dark:text-slate-300 leading-relaxed">
+                <p className="text-sm text-[#5A6472] leading-relaxed">
                   School of Computing and Informatics. Focused on algorithms, relational database systems, network design, and software engineering principles.
                 </p>
               </div>
-              <div className="pt-6 mt-6 border-t border-slate-100 dark:border-[#1E3A5F]">
+              <div className="pt-6 mt-6 border-t border-slate-100">
                 <Button href="/about" variant="ghost" size="sm" className="px-0 font-bold text-[#D9A321]">
                   Read Academic Story <ArrowRight size={14} className="ml-1" />
                 </Button>
@@ -88,23 +96,23 @@ export default function HomePage() {
           <MotionReveal delay={0.12} duration={0.3} className="h-full">
             <Card className="p-8 flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] flex items-center justify-center text-[#D9A321] mb-6">
+                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] border border-slate-200 flex items-center justify-center text-[#D9A321] mb-6">
                   <Network size={24} />
                 </div>
                 <span className="text-xs font-bold text-[#D9A321] uppercase tracking-wider block mb-1">
                   Infrastructure Focus
                 </span>
-                <h3 className="text-xl font-bold text-[#071B33] dark:text-white mb-2">
+                <h3 className="text-xl font-bold text-[#071B33] mb-2">
                   Cisco CCNA 1 Coursework
                 </h3>
-                <p className="text-sm font-semibold text-[#071B33] dark:text-slate-200 mb-4">
+                <p className="text-sm font-semibold text-[#071B33] mb-4">
                   Introduction to Networks (SummerCamp25)
                 </p>
-                <p className="text-sm text-[#5A6472] dark:text-slate-300 leading-relaxed">
+                <p className="text-sm text-[#5A6472] leading-relaxed">
                   Proficient in IPv4/IPv6 VLSM subnetting, LAN switching architecture, routing protocols, and Packet Tracer network topology design.
                 </p>
               </div>
-              <div className="pt-6 mt-6 border-t border-slate-100 dark:border-[#1E3A5F]">
+              <div className="pt-6 mt-6 border-t border-slate-100">
                 <Button href="/networking" variant="ghost" size="sm" className="px-0 font-bold text-[#D9A321]">
                   View Network Topologies <ArrowRight size={14} className="ml-1" />
                 </Button>
@@ -116,31 +124,31 @@ export default function HomePage() {
           <MotionReveal delay={0.18} duration={0.3} className="h-full">
             <Card className="p-8 flex flex-col justify-between h-full">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] flex items-center justify-center text-[#D9A321] mb-6">
+                <div className="w-12 h-12 rounded-xl bg-[#F4F6F8] border border-slate-200 flex items-center justify-center text-[#D9A321] mb-6">
                   <ShieldCheck size={24} />
                 </div>
                 <span className="text-xs font-bold text-[#D9A321] uppercase tracking-wider block mb-1">
                   Verified Credentials
                 </span>
-                <h3 className="text-xl font-bold text-[#071B33] dark:text-white mb-2">
+                <h3 className="text-xl font-bold text-[#071B33] mb-2">
                   Certifications & Badges
                 </h3>
-                <p className="text-sm font-semibold text-[#071B33] dark:text-slate-200 mb-4">
+                <p className="text-sm font-semibold text-[#071B33] mb-4">
                   Cisco Academy & Maseno Impact
                 </p>
-                <p className="text-sm text-[#5A6472] dark:text-slate-300 leading-relaxed mb-4">
+                <p className="text-sm text-[#5A6472] leading-relaxed mb-4">
                   Transparent verification of technical milestones, including Hardware & Upgrade Support and English for IT 1.
                 </p>
                 <div className="space-y-2">
                   {certs.slice(0, 2).map((c, i) => (
-                    <div key={i} className="text-xs flex items-center justify-between text-slate-500 dark:text-slate-400">
-                      <span className="font-medium text-[#071B33] dark:text-white truncate max-w-[200px]">{c.title}</span>
+                    <div key={i} className="text-xs flex items-center justify-between text-slate-500">
+                      <span className="font-medium text-[#071B33] truncate max-w-[200px]">{c.title}</span>
                       <span className="text-[#D9A321] font-bold">{c.date}</span>
                     </div>
                   ))}
                 </div>
               </div>
-              <div className="pt-6 mt-6 border-t border-slate-100 dark:border-[#1E3A5F]">
+              <div className="pt-6 mt-6 border-t border-slate-100">
                 <Button href="/certifications" variant="ghost" size="sm" className="px-0 font-bold text-[#D9A321]">
                   View Credentials <ExternalLink size={14} className="ml-1" />
                 </Button>
@@ -151,7 +159,7 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* 4. Skills Snapshot */}
+      {/* 5. Skills Snapshot */}
       <Section
         id="skills-preview"
         alternate
@@ -162,11 +170,11 @@ export default function HomePage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           {previewCategories.map((cat, idx) => (
             <MotionReveal key={cat.title} delay={idx * 0.08} duration={0.3} className="h-full">
-              <div className="p-6 rounded-2xl bg-white dark:bg-[#0D2544] border border-slate-200 dark:border-[#1E3A5F] h-full flex flex-col justify-between">
+              <div className="p-6 rounded-2xl bg-white border border-slate-200 h-full flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center gap-3 mb-4 pb-3 border-b border-slate-100 dark:border-[#1E3A5F]">
+                  <div className="flex items-center gap-3 mb-4 pb-3 border-b border-slate-100">
                     {cat.icon}
-                    <h4 className="font-bold text-[#071B33] dark:text-white">{cat.title}</h4>
+                    <h4 className="font-bold text-[#071B33]">{cat.title}</h4>
                   </div>
                   <div className="space-y-2">
                     {cat.skills.map((skill) => (
@@ -174,7 +182,7 @@ export default function HomePage() {
                         key={skill.name}
                         className="flex items-center justify-between text-xs py-1.5"
                       >
-                        <span className="font-medium text-[#071B33] dark:text-slate-200">{skill.name}</span>
+                        <span className="font-medium text-[#071B33]">{skill.name}</span>
                         <Badge variant={skill.level.includes("Practical") ? "gold" : "neutral"} size="sm">
                           {skill.level}
                         </Badge>
@@ -194,25 +202,27 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* 5. Call To Action Banner */}
+      {/* 6. Call To Action Banner */}
       <Section id="cta-banner" className="py-20">
         <MotionReveal delay={0.1} duration={0.35} yOffset={14}>
-          <div className="rounded-3xl bg-gradient-to-r from-[#071B33] via-[#0D2544] to-[#071B33] border-2 border-[#D9A321] p-8 md:p-14 text-center text-white relative overflow-hidden shadow-2xl">
+          {/* Changed the dark gradient to a clean white/light gray with a strong border */}
+          <div className="rounded-3xl bg-[#F4F6F8] border-2 border-[#D9A321] p-8 md:p-14 text-center text-[#071B33] relative overflow-hidden shadow-xl">
             <div className="max-w-3xl mx-auto relative z-10">
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D9A321]/20 border border-[#D9A321]/40 text-xs font-bold text-[#D9A321] uppercase tracking-wider mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D9A321]/10 border border-[#D9A321]/30 text-xs font-bold text-[#D9A321] uppercase tracking-wider mb-6">
                 <Sparkles size={14} /> Open for Industry Attachment
               </span>
               <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
                 Looking for a Dedicated IT & Software Innovator?
               </h2>
-              <p className="text-base md:text-lg text-slate-300 mb-8 leading-relaxed">
+              <p className="text-base md:text-lg text-[#5A6472] mb-8 leading-relaxed">
                 I bring a disciplined work ethic, solid foundational skills in networking and full-stack software development, and an unquenchable drive to solve technical problems. Let&apos;s connect!
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Button href="/contact" variant="primary" size="lg">
                   Initiate Attachment Inquiry
                 </Button>
-                <Button href="/resume" variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-[#071B33]">
+                {/* Fixed the outline button to be visible on a white background */}
+                <Button href="/resume" variant="outline" size="lg" className="border-[#071B33] text-[#071B33] hover:bg-[#071B33] hover:text-white">
                   Download Curriculum Vitae
                 </Button>
               </div>

@@ -22,11 +22,11 @@ export default function Section({
   children,
 }: SectionProps) {
   const bgClass = alternate
-    ? "bg-[#F4F6F8] dark:bg-[#0D2544]"
-    : "bg-white dark:bg-[#071B33]";
+    ? "bg-[#F4F6F8]"
+    : "bg-white";
 
   return (
-    <section id={id} className={`py-16 md:py-24 transition-colors ${bgClass} ${className}`}>
+    <section id={id} className={`py-16 md:py-24 ${bgClass} ${className}`}>
       <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${containerClassName}`}>
         {(title || subtitle || tag) && (
           <div className="mb-12 max-w-3xl">
@@ -36,12 +36,12 @@ export default function Section({
               </span>
             )}
             {title && (
-              <h2 className="text-3xl md:text-4xl font-extrabold text-[#071B33] dark:text-white tracking-tight">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-[#071B33] tracking-tight">
                 {title}
               </h2>
             )}
             {subtitle && (
-              <p className="mt-3 text-base md:text-lg text-[#5A6472] dark:text-slate-300 leading-relaxed">
+              <p className="mt-3 text-base md:text-lg text-[#5A6472] leading-relaxed">
                 {subtitle}
               </p>
             )}

@@ -44,6 +44,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: "/icon.svg", // This points to app/icon.svg
+  },
 };
 
 export default function RootLayout({
@@ -52,30 +55,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  const stored = localStorage.getItem('portfolio-theme');
-                  const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
-                  const theme = stored ? stored : (supportDarkMode ? 'dark' : 'dark');
-                  if (theme === 'dark') {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                    document.documentElement.classList.add('dark');
-                  } else {
-                    document.documentElement.setAttribute('data-theme', 'light');
-                    document.documentElement.classList.remove('dark');
-                  }
-                } catch (e) {}
-              })();
-            `,
-          }}
-        />
-      </head>
-      <body className="flex flex-col min-h-screen bg-white dark:bg-[#071B33] text-[#2D3748] dark:text-slate-100 transition-colors duration-200">
+    // Removed suppressHydrationWarning since we removed the theme script
+    <html lang="en">
+      <body className="flex flex-col min-h-screen bg-white text-[#2D3748] antialiased">
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />

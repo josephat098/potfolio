@@ -24,7 +24,7 @@ export default function FeaturedProjects() {
       <div className="text-center">
         <Link
           href="/projects"
-          className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm bg-white dark:bg-[#0D2544] border-2 border-[#D9A321] text-[#071B33] dark:text-[#D9A321] hover:bg-[#D9A321] hover:text-[#071B33] dark:hover:text-[#071B33] shadow-sm transition-all"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm bg-white border-2 border-[#D9A321] text-[#071B33] hover:bg-[#D9A321] hover:text-[#071B33] shadow-sm transition-all"
         >
           Explore All Projects & Architecture Repositories <ArrowRight size={16} />
         </Link>

@@ -28,8 +28,8 @@ export default function ContactForm() {
     setErrorMessage("");
 
     try {
-      // Using Formspree endpoint or fallback
-      const response = await fetch("https://formspree.io/f/xbjvkqzp", {
+      // Make sure to replace 'xbjvkqzp' with YOUR OWN Formspree ID if you haven't already!
+      const response = await fetch("https://formspree.io/f/xwlbkkqa", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -55,21 +55,21 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="bg-white dark:bg-[#0D2544] border border-slate-200 dark:border-[#1E3A5F] rounded-2xl p-6 sm:p-8 shadow-sm">
-      <h3 className="text-xl font-bold text-[#071B33] dark:text-white mb-2">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <h3 className="text-xl font-bold text-[#071B33] mb-2">
         Send a Message
       </h3>
-      <p className="text-sm text-[#5A6472] dark:text-slate-300 mb-6">
+      <p className="text-sm text-[#5A6472] mb-6">
         Have an IT attachment opportunity, collaborative project, or inquiry? Fill out the form below and I will get back to you promptly.
       </p>
 
       {status === "success" ? (
-        <div className="p-6 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+        <div className="p-6 rounded-xl bg-emerald-50 border border-emerald-200 text-center">
           <CheckCircle2 size={40} className="mx-auto text-emerald-500 mb-3" />
-          <h4 className="text-lg font-bold text-emerald-600 dark:text-emerald-400 mb-1">
+          <h4 className="text-lg font-bold text-emerald-700 mb-1">
             Message Sent Successfully!
           </h4>
-          <p className="text-sm text-[#5A6472] dark:text-slate-300 mb-4">
+          <p className="text-sm text-[#5A6472] mb-4">
             Thank you for reaching out. I have received your note and will reply to your email address shortly.
           </p>
           <button
@@ -82,7 +82,7 @@ export default function ContactForm() {
       ) : (
         <form onSubmit={handleSubmit} className="space-y-4">
           {status === "error" && (
-            <div className="p-3.5 rounded-lg bg-red-500/10 border border-red-500/30 flex items-start gap-2.5 text-xs text-red-600 dark:text-red-400">
+            <div className="p-3.5 rounded-lg bg-red-50 border border-red-200 flex items-start gap-2.5 text-xs text-red-600">
               <AlertCircle size={16} className="shrink-0 mt-0.5" />
               <span>{errorMessage}</span>
             </div>
@@ -91,7 +91,7 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="name"
-              className="block text-xs font-bold text-[#071B33] dark:text-slate-200 uppercase tracking-wider mb-1.5"
+              className="block text-xs font-bold text-[#071B33] uppercase tracking-wider mb-1.5"
             >
               Full Name <span className="text-[#D9A321]">*</span>
             </label>
@@ -103,14 +103,14 @@ export default function ContactForm() {
               value={formData.name}
               onChange={handleChange}
               placeholder="e.g. Jane Doe"
-              className="w-full px-4 py-2.5 rounded-lg text-sm bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] text-[#071B33] dark:text-white placeholder-slate-400 focus:outline-none focus:border-[#D9A321]"
+              className="w-full px-4 py-2.5 rounded-lg text-sm bg-white border border-slate-300 text-[#071B33] placeholder-slate-500 focus:outline-none focus:border-[#D9A321] focus:ring-1 focus:ring-[#D9A321] transition-all"
             />
           </div>
 
           <div>
             <label
               htmlFor="email"
-              className="block text-xs font-bold text-[#071B33] dark:text-slate-200 uppercase tracking-wider mb-1.5"
+              className="block text-xs font-bold text-[#071B33] uppercase tracking-wider mb-1.5"
             >
               Email Address <span className="text-[#D9A321]">*</span>
             </label>
@@ -122,14 +122,14 @@ export default function ContactForm() {
               value={formData.email}
               onChange={handleChange}
               placeholder="e.g. jane@company.com"
-              className="w-full px-4 py-2.5 rounded-lg text-sm bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] text-[#071B33] dark:text-white placeholder-slate-400 focus:outline-none focus:border-[#D9A321]"
+              className="w-full px-4 py-2.5 rounded-lg text-sm bg-white border border-slate-300 text-[#071B33] placeholder-slate-500 focus:outline-none focus:border-[#D9A321] focus:ring-1 focus:ring-[#D9A321] transition-all"
             />
           </div>
 
           <div>
             <label
               htmlFor="subject"
-              className="block text-xs font-bold text-[#071B33] dark:text-slate-200 uppercase tracking-wider mb-1.5"
+              className="block text-xs font-bold text-[#071B33] uppercase tracking-wider mb-1.5"
             >
               Inquiry Type <span className="text-[#D9A321]">*</span>
             </label>
@@ -139,7 +139,7 @@ export default function ContactForm() {
               required
               value={formData.subject}
               onChange={handleChange}
-              className="w-full px-4 py-2.5 rounded-lg text-sm bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] text-[#071B33] dark:text-white focus:outline-none focus:border-[#D9A321]"
+              className="w-full px-4 py-2.5 rounded-lg text-sm bg-white border border-slate-300 text-[#071B33] focus:outline-none focus:border-[#D9A321] focus:ring-1 focus:ring-[#D9A321] transition-all"
             >
               <option value="">Select a topic...</option>
               <option value="IT Attachment Opportunity">IT Attachment Opportunity</option>
@@ -153,7 +153,7 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="message"
-              className="block text-xs font-bold text-[#071B33] dark:text-slate-200 uppercase tracking-wider mb-1.5"
+              className="block text-xs font-bold text-[#071B33] uppercase tracking-wider mb-1.5"
             >
               Message <span className="text-[#D9A321]">*</span>
             </label>
@@ -165,7 +165,7 @@ export default function ContactForm() {
               value={formData.message}
               onChange={handleChange}
               placeholder="Please provide details regarding your inquiry, organization, or project scope..."
-              className="w-full px-4 py-2.5 rounded-lg text-sm bg-[#F4F6F8] dark:bg-[#102C52] border border-slate-200 dark:border-[#1E3A5F] text-[#071B33] dark:text-white placeholder-slate-400 focus:outline-none focus:border-[#D9A321] resize-none"
+              className="w-full px-4 py-2.5 rounded-lg text-sm bg-white border border-slate-300 text-[#071B33] placeholder-slate-500 focus:outline-none focus:border-[#D9A321] focus:ring-1 focus:ring-[#D9A321] resize-none transition-all"
             />
           </div>
 

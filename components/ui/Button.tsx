@@ -40,11 +40,11 @@ export default function Button({
     primary:
       "bg-[#D9A321] text-[#071B33] hover:bg-[#C28E18] active:bg-[#AA7B12] shadow-sm hover:shadow transition-all duration-200 border border-transparent font-bold",
     secondary:
-      "bg-[#071B33] text-white hover:bg-[#0D2544] dark:bg-[#0D2544] dark:hover:bg-[#102C52] border border-slate-700/50 shadow-sm transition-all duration-200",
+      "bg-[#F4F6F8] text-[#071B33] border border-slate-300 hover:bg-slate-200 shadow-sm transition-all duration-200",
     outline:
-      "border-2 border-[#D9A321] text-[#071B33] dark:text-[#D9A321] hover:bg-[#D9A321] hover:text-[#071B33] dark:hover:text-[#071B33] transition-all duration-200",
+      "border-2 border-[#D9A321] text-[#071B33] hover:bg-[#D9A321] hover:text-[#071B33] transition-all duration-200",
     ghost:
-      "text-[#071B33] dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-[#0D2544] transition-colors duration-150",
+      "text-[#071B33] hover:bg-slate-100 transition-colors duration-150",
   };
 
   const baseStyles =

@@ -11,7 +11,7 @@
       "Developing institutional web application architectures (Jostech Genesis, Maseno TFMS).",
       "Active participant in tech study groups and peer software problem solving."
     ],
-    "technologies": ["Python", "Django", "MySQL", "Cisco Packet Tracer", "HTML/CSS", "JavaScript"]
+    "technologies": ["Python", "MySQL", "Cisco Packet Tracer", "HTML/CSS", "JavaScript","Java","Microsoft Office Suite"]
   },
   {
     "role": "Independent Project Developer & Innovator",
@@ -30,7 +30,7 @@
   {
     "role": "Graphic & Interface Designer",
     "organization": "Creative & Digital Media Projects",
-    "period": "2023 – Present",
+    "period": "2024 – Present",
     "location": "Kisumu, Kenya",
     "type": "Community",
     "description": "Crafting visual identities, marketing collateral, event posters, and web user interface prototypes with a focus on visual hierarchy and typography.",
@@ -38,6 +38,6 @@
       "Designed digital flyers, brand marks, and high-impact event posters for campus communities.",
       "Created UI/UX wireframes and high-fidelity mockups for web platform initiatives."
     ],
-    "technologies": ["Adobe Illustrator", "Photoshop", "Figma", "Canva"]
+    "technologies": ["Canva", "Photoshop", "Figma"]
   }
 ]

@@ -24,10 +24,10 @@ export default function Badge({
     gold: "bg-[#D9A321]/15 text-[#D9A321] border border-[#D9A321]/40",
     navy: "bg-[#071B33] text-white border border-[#1E3A5F]",
     neutral:
-      "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700",
+      "bg-[#F4F6F8] text-[#071B33] border border-slate-200",
     success:
-      "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30",
-    blue: "bg-sky-500/10 text-sky-600 dark:text-sky-400 border border-sky-500/30",
+      "bg-emerald-50 text-emerald-700 border border-emerald-200",
+    blue: "bg-sky-50 text-sky-700 border border-sky-200",
   };
 
   return (
