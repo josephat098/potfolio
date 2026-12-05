@@ -94,9 +94,11 @@ export function getSkills(): SkillsFile {
   if (!fs.existsSync(filePath)) {
     return {
       programming: [],
+      ai_and_innovation: [],
       networking: [],
       database_backend: [],
       design_creative: [],
+      basic_literacy: [],
       professional: [],
     };
   }

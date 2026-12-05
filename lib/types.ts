@@ -19,11 +19,12 @@ export interface SkillCategoryData {
 }
 
 export interface SkillsFile {
-  ai_and_innovation: never[];
   programming: Skill[];
+  ai_and_innovation: Skill[];
   networking: Skill[];
   database_backend: Skill[];
   design_creative: Skill[];
+  basic_literacy: Skill[];
   professional: Skill[];
 }
 
