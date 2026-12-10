@@ -75,7 +75,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border-2 border-[#D9A321] shadow-sm group-hover:scale-105 transition-transform bg-[#071B33] relative">
               <img 
-                src="/profile.jpeg" 
+                src="/profile.png" 
                 alt="Josephat Opiyo" 
                 className="object-cover w-full h-full"
               />
