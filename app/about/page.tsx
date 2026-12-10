@@ -150,21 +150,21 @@ export default function AboutPage() {
                 <Code2 size={18} className="text-[#D9A321] shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-bold text-[#071B33]">Core Focus</span>
-                  <span className="text-xs text-[#5A6472]">Full-Stack Development & Python</span>
+                  <span className="text-xs text-[#5A6472]">Web Development, Networking & Cybersecurity</span>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <Cpu size={18} className="text-[#D9A321] shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-bold text-[#071B33]">Infrastructure</span>
-                  <span className="text-xs text-[#5A6472]">Cisco CCNA 1, Linux Administration</span>
+                  <span className="text-xs text-[#5A6472]">Cisco CCNA 1</span>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <Target size={18} className="text-[#D9A321] shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-bold text-[#071B33]">Immediate Goal</span>
-                  <span className="text-xs text-[#5A6472]">IT Industrial Attachment (2025/2026)</span>
+                  <span className="text-xs text-[#5A6472]">IT Industrial Attachment (2026/2027)</span>
                 </div>
               </li>
             </ul>
