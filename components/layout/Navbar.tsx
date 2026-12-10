@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, FileDown } from "lucide-react";
 
@@ -72,14 +71,12 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           
-          {/* Brand Logo - Made image bigger on mobile */}
+                    {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border-2 border-[#D9A321] shadow-sm group-hover:scale-105 transition-transform bg-[#071B33] relative">
-              <Image 
+              <img 
                 src="/profile.jpeg" 
                 alt="Josephat Opiyo" 
-                width={48} 
-                height={48} 
                 className="object-cover w-full h-full"
               />
             </div>
