@@ -71,11 +71,12 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           
-                    {/* Brand Logo */}
+          {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border-2 border-[#D9A321] shadow-sm group-hover:scale-105 transition-transform bg-[#071B33] relative">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border-2 border-[#D9A321] shadow-sm group-hover:scale-105 transition-transform bg-[#F4F6F8] relative">
+              {/* Cartoon Avatar from DiceBear */}
               <img 
-                src="/profile.png" 
+                src="https://api.dicebear.com/8.x/micah/svg?seed=Josephat&backgroundColor=f4f6f8" 
                 alt="Josephat Opiyo" 
                 className="object-cover w-full h-full"
               />
@@ -154,7 +155,7 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Drawer - Now an absolute overlay so it doesn't mess up page spacing */}
+      {/* Mobile Drawer */}
       {isOpen && (
         <div className="lg:hidden absolute top-full left-0 w-full bg-white border-b border-slate-200 shadow-2xl max-h-[85vh] overflow-y-auto">
           <div className="px-4 pt-3 pb-6 space-y-1">
