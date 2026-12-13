@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Code2, Calendar } from "lucide-react";
+import { ArrowRight, Code2, Calendar, ExternalLink } from "lucide-react";
 import { ProjectFrontmatter } from "@/lib/types";
 import { getStatusBadgeStyle, formatDate } from "@/lib/utils";
 import MotionReveal from "@/components/theme/MotionReveal";
@@ -59,17 +59,33 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
           )}
         </div>
 
-        {/* Card Footer with Date and Link */}
+        {/* Card Footer with Date and Links */}
         <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-[#5A6472]">
           <span className="flex items-center gap-1">
             <Calendar size={13} /> {formatDate(project.startDate)}
           </span>
-          <Link
-            href={`/projects/${project.slug}`}
-            className="inline-flex items-center font-bold text-[#071B33] group-hover:translate-x-1 transition-transform"
-          >
-            Case Study <ArrowRight size={14} className="ml-1 text-[#D9A321]" />
-          </Link>
+          
+          <div className="flex items-center gap-4">
+            {/* NEW: Live Demo Link */}
+            {project.liveDemo && (
+              <a
+                href={project.liveDemo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center font-bold text-[#071B33] hover:text-[#D9A321] transition-colors"
+              >
+                Live Site <ExternalLink size={13} className="ml-1 text-[#D9A321]" />
+              </a>
+            )}
+
+            {/* Existing Case Study Link */}
+            <Link
+              href={`/projects/${project.slug}`}
+              className="inline-flex items-center font-bold text-[#071B33] group-hover:translate-x-1 transition-transform"
+            >
+              Case Study <ArrowRight size={14} className="ml-1 text-[#D9A321]" />
+            </Link>
+          </div>
         </div>
       </div>
     </MotionReveal>

@@ -8,9 +8,10 @@ featured: true
 thumbnail: "/images/projects/jostech-genesis/thumb.png"
 screenshots: []
 repository: "https://github.com/josephat098"
-liveDemo: ""
+liveDemo: "https://jostechgenesis.vercel.app"
 startDate: "2025-01"
 summary: "A modular multi-service web platform designed to streamline student resources, technology tools, and digital collaboration."
+
 ---
 
 ## The Problem
